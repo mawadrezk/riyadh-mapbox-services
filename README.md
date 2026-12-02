@@ -1,5 +1,5 @@
 <h1 align="center">🗺️ Riyadh Services Map: Mapbox</h1>
-<p align="center"><b>3,039 real services across Riyadh on a Mapbox map, with instant type filters and a full Arabic RTL interface.</b><br>خريطة تفاعلية تعرض 3039 خدمة من OpenStreetMap باستخدام Mapbox GL JS</p>
+<p align="center"><b>3,039 real services across Riyadh on a Mapbox map, with instant type filters and a full Arabic RTL interface.</b></p>
 
 <p align="center">
   <a href="https://mawadrezk.github.io/riyadh-mapbox-services/"><img src="https://img.shields.io/badge/Live_Demo-Open_the_map-1976d2?style=for-the-badge&logo=mapbox&logoColor=white" alt="Live demo"></a>
